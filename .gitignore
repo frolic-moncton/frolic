@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dépendances et compilation
+node_modules/
+.next/
+out/
+dist/
+coverage/
+playwright-report/
+test-results/
+.vercel/
+
+# Documents privés de l'équipe : ne jamais publier
+prive/
+PROMPT_V1.md
+
+# Systèmes et éditeurs
+.DS_Store
+Thumbs.db
+*.log

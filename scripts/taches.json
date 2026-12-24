@@ -1,0 +1,327 @@
+{
+  "phases": [
+    {
+      "title": "Phase 0 : bases",
+      "end": "2026-12-26"
+    },
+    {
+      "title": "Phase 1 : données",
+      "end": "2026-12-30"
+    },
+    {
+      "title": "Phase 2 : pages",
+      "end": "2027-01-04"
+    },
+    {
+      "title": "Phase 3 : actions",
+      "end": "2027-01-07"
+    },
+    {
+      "title": "Phase 4 : solidité",
+      "end": "2027-01-09"
+    },
+    {
+      "title": "Phase 5 : essai et lancement",
+      "end": "2027-01-11"
+    }
+  ],
+  "tasks": [
+    {
+      "phase": "Phase 0 : bases",
+      "role": "Équipe",
+      "title": "Signer l'entente d'équipe",
+      "start": "2026-12-24",
+      "end": "2026-12-26",
+      "goal": "Se mettre d'accord par écrit avant de coder. Le document reste privé, hors du dépôt.",
+      "done": [
+        "Départ d'un membre, propriété du code et décisions sont réglés",
+        "Les trois membres ont accepté"
+      ],
+      "review": "Les trois membres"
+    },
+    {
+      "phase": "Phase 0 : bases",
+      "role": "Équipe",
+      "title": "S'entraîner : une pull request chacun",
+      "start": "2026-12-24",
+      "end": "2026-12-26",
+      "goal": "Suivre une fois tout le parcours de CONTRIBUTING.md en ajoutant son nom GitHub dans docs/ROLES.md.",
+      "done": [
+        "Trois pull requests fusionnées",
+        "Chacun a relu celle d'un autre"
+      ],
+      "review": "Les trois membres"
+    },
+    {
+      "phase": "Phase 0 : bases",
+      "role": "Contenu",
+      "title": "Vérifier le nom Frolic",
+      "start": "2026-12-24",
+      "end": "2026-12-26",
+      "goal": "S'assurer que le nom est utilisable avant d'acheter un domaine.",
+      "done": [
+        "Recherche faite dans la base des marques canadiennes",
+        "Noms d'utilisateur vérifiés sur Instagram, TikTok et Facebook",
+        "Résultat résumé dans cette tâche"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 0 : bases",
+      "role": "Données",
+      "title": "Vérifier les limites des forfaits gratuits",
+      "start": "2026-12-24",
+      "end": "2026-12-26",
+      "goal": "Connaître les limites avant de choisir les services.",
+      "done": [
+        "Vercel, Supabase et le service de courriel vérifiés sur leurs pages officielles",
+        "docs/COUTS.md créé avec les dates"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 0 : bases",
+      "role": "Site",
+      "title": "Mettre une page vide en ligne",
+      "start": "2026-12-25",
+      "end": "2026-12-26",
+      "goal": "Prouver que le chemin du code jusqu'au site fonctionne.",
+      "done": [
+        "Projet Next.js avec TypeScript créé",
+        "Page visible en ligne",
+        "Commandes d'installation dans README.md"
+      ],
+      "review": "Contenu"
+    },
+    {
+      "phase": "Phase 0 : bases",
+      "role": "Site",
+      "title": "Protéger la branche main",
+      "start": "2026-12-24",
+      "end": "2026-12-25",
+      "goal": "Empêcher les modifications sans relecture.",
+      "done": [
+        "Pull request et une approbation obligatoires",
+        "Un envoi direct sur main est refusé"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 1 : données",
+      "role": "Données",
+      "title": "Créer les tables et les règles d'accès",
+      "start": "2026-12-27",
+      "end": "2026-12-29",
+      "goal": "Stocker les activités en base, avec lecture publique limitée.",
+      "done": [
+        "Migrations dans le dépôt",
+        "Le public ne lit que les activités publiées ou annulées",
+        "Prix supérieur à 20 $ refusé"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 1 : données",
+      "role": "Site",
+      "title": "Protéger la connexion admin",
+      "start": "2026-12-27",
+      "end": "2026-12-29",
+      "goal": "Réserver l'administration aux trois membres.",
+      "done": [
+        "Aucune inscription ouverte",
+        "Double authentification active",
+        "Accès refusé testé"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 1 : données",
+      "role": "Données",
+      "title": "Créer le formulaire admin des activités",
+      "start": "2026-12-29",
+      "end": "2026-12-30",
+      "goal": "Ajouter, corriger, publier et annuler une activité.",
+      "done": [
+        "Champs FR et EN obligatoires pour publier",
+        "Source et date de vérification obligatoires"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 1 : données",
+      "role": "Contenu",
+      "title": "Trouver et saisir 10 vraies activités",
+      "start": "2026-12-27",
+      "end": "2026-12-30",
+      "goal": "Tester l'idée avec de vraies activités à 20 $ ou moins.",
+      "done": [
+        "10 activités vérifiées sur leur page officielle",
+        "Descriptions écrites par nous",
+        "docs/SOURCES.md rempli"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 2 : pages",
+      "role": "Site",
+      "title": "Construire la page d'accueil",
+      "start": "2026-12-31",
+      "end": "2027-01-02",
+      "goal": "Afficher la semaine selon le croquis.",
+      "done": [
+        "Activités réelles affichées",
+        "Utilisable sur téléphone",
+        "État vide prévu"
+      ],
+      "review": "Contenu"
+    },
+    {
+      "phase": "Phase 2 : pages",
+      "role": "Données",
+      "title": "Ajouter les filtres et la gestion des dates",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "goal": "Filtrer par jour, catégorie et gratuit, à l'heure de Moncton.",
+      "done": [
+        "Activités terminées masquées",
+        "Filtres et fuseau horaire testés"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 2 : pages",
+      "role": "Site",
+      "title": "Construire la fiche d'activité",
+      "start": "2027-01-02",
+      "end": "2027-01-04",
+      "goal": "Donner tout ce qu'il faut pour y aller.",
+      "done": [
+        "Date limite, prix, lieu, bus et langue visibles",
+        "Lien officiel fonctionnel",
+        "Bloc Ta première fois présent"
+      ],
+      "review": "Contenu"
+    },
+    {
+      "phase": "Phase 2 : pages",
+      "role": "Contenu",
+      "title": "Écrire tous les textes en français et en anglais",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "goal": "Avoir un site complet dans les deux langues.",
+      "done": [
+        "Aucun texte manquant",
+        "Page Qui sommes-nous écrite avec l'origine du nom"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 3 : actions",
+      "role": "Données",
+      "title": "Créer le bouton Ajouter au calendrier",
+      "start": "2027-01-05",
+      "end": "2027-01-06",
+      "goal": "Offrir un rappel sans demander de courriel.",
+      "done": [
+        "Fichier .ics testé sur Google, Apple et Outlook",
+        "Alerte prévue avant la date limite"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 3 : actions",
+      "role": "Site",
+      "title": "Créer le formulaire Proposer une activité",
+      "start": "2027-01-05",
+      "end": "2027-01-07",
+      "goal": "Recevoir des activités des organisateurs.",
+      "done": [
+        "Accord de publication demandé",
+        "Aucune publication automatique",
+        "Protection contre les robots"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 3 : actions",
+      "role": "Contenu",
+      "title": "Préparer les courriels, test interne seulement",
+      "start": "2027-01-05",
+      "end": "2027-01-07",
+      "goal": "Tester le rappel et le courriel du jeudi entre nous.",
+      "done": [
+        "Envoi limité aux trois membres",
+        "Désabonnement testé",
+        "Aucun double envoi"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 4 : solidité",
+      "role": "Site",
+      "title": "Vérifier la sécurité",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "goal": "Corriger les failles avant le public.",
+      "done": [
+        "Aucun secret dans l'historique",
+        "Dépendances vérifiées",
+        "Accès admin testé sans connexion"
+      ],
+      "review": "Données"
+    },
+    {
+      "phase": "Phase 4 : solidité",
+      "role": "Contenu",
+      "title": "Vérifier l'accessibilité et les pages légales",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "goal": "Rendre le site utilisable et transparent.",
+      "done": [
+        "Navigation au clavier testée",
+        "Confidentialité et Conditions en ligne, marquées à faire relire"
+      ],
+      "review": "Site"
+    },
+    {
+      "phase": "Phase 4 : solidité",
+      "role": "Données",
+      "title": "Atteindre 20 activités vérifiées",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "goal": "Avoir assez de choix au lancement.",
+      "done": [
+        "20 activités publiées",
+        "docs/GUIDE_HEBDO.md écrit"
+      ],
+      "review": "Contenu"
+    },
+    {
+      "phase": "Phase 5 : essai et lancement",
+      "role": "Équipe",
+      "title": "Faire tester par 5 nouveaux arrivants",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "goal": "Observer sans aider, puis corriger le plus grave.",
+      "done": [
+        "Cinq essais notés, sans nom",
+        "Bogues bloquants corrigés"
+      ],
+      "review": "Les trois membres"
+    },
+    {
+      "phase": "Phase 5 : essai et lancement",
+      "role": "Équipe",
+      "title": "Lancer Frolic",
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "goal": "Ouvrir le site au public.",
+      "done": [
+        "Site vérifié sur téléphone",
+        "Annonce publiée",
+        "Premier bilan prévu"
+      ],
+      "review": "Les trois membres"
+    }
+  ]
+}
